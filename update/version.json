@@ -1,0 +1,13 @@
+{
+  "versionCode": 43,
+  "versionName": "1.00",
+  "sizeBytes": 29507121,
+  "sha256": "c91288dd7f032c0fb5dd3864b06a14823fc3e7b201ece2d4aa7a4776882f0dae",
+  "apkUrl": "https://github.com/VKeyboard/OmniLens/releases/download/v1.0.18/OmniLens.apk",
+  "minVersionCode": 0,
+  "mandatory": false,
+  "notes": {
+    "ar": "تحديث OmniLens: زر التحقق من التحديثات بقى بيشتغل في كل مرة (كان بيسكت لو فيه عرض تحديث قديم معلّق)، والتحقق بقى بيقرا ملف الإصدار الأول قبل تنزيل ملفات البيانات، وفيه مسار ثالث على GitHub لو الموقع مش متاح، وكل محاولة بقت تتسجل في سجل الأخطاء.",
+    "en": "OmniLens update: the check-for-updates button now always runs (it used to stay silent while an old offer was pending), the version manifest is read before the data files download, a third host on GitHub covers an unreachable site, and every attempt is written to the error log."
+  }
+}
