@@ -1,13 +1,13 @@
 {
-  "versionCode": 43,
+  "versionCode": 44,
   "versionName": "1.00",
-  "sizeBytes": 29507121,
-  "sha256": "c91288dd7f032c0fb5dd3864b06a14823fc3e7b201ece2d4aa7a4776882f0dae",
-  "apkUrl": "https://github.com/VKeyboard/OmniLens/releases/download/v1.0.18/OmniLens.apk",
+  "sizeBytes": 29507122,
+  "sha256": "7d25251cec5fa4ec34f821401397faa7df169ac2d15ebe0de897b30439cd81f2",
+  "apkUrl": "https://github.com/VKeyboard/OmniLens/releases/download/v1.0.19/OmniLens.apk",
   "minVersionCode": 0,
   "mandatory": false,
   "notes": {
-    "ar": "تحديث OmniLens: زر التحقق من التحديثات بقى بيشتغل في كل مرة (كان بيسكت لو فيه عرض تحديث قديم معلّق)، والتحقق بقى بيقرا ملف الإصدار الأول قبل تنزيل ملفات البيانات، وفيه مسار ثالث على GitHub لو الموقع مش متاح، وكل محاولة بقت تتسجل في سجل الأخطاء.",
-    "en": "OmniLens update: the check-for-updates button now always runs (it used to stay silent while an old offer was pending), the version manifest is read before the data files download, a third host on GitHub covers an unreachable site, and every attempt is written to the error log."
+    "ar": "تحديث OmniLens: الرابط المنسوخ بيتلقط أول ما تفتح التطبيق، ولصق أي رابط فيديو بيشغّل الفيديو ويوصفه وهو شغال من غير شاشة تنزيل، والكاميرا بتتقفل تمامًا في أي فيديو، ووصف الفيديو بقى ببرومبت خاص بيه من غير ترحيب، والوقف أو الرجوع أو الإغلاق بيقطع الجلسة كلها، ولو الفيديو خلص وفيه جزء ما اتوصفش بيكمّل وصفه.",
+    "en": "OmniLens update: a copied link is picked up when the app opens, pasting any video link plays it and describes it while it plays with no download screen, the camera is fully off for every video, video description has its own prompt with no greeting, stopping or going back or closing cuts the whole session, and a video that ends with part undescribed keeps describing what is left."
   }
 }
