@@ -1,13 +1,13 @@
 {
-  "versionCode": 46,
+  "versionCode": 48,
   "versionName": "1.00",
-  "sizeBytes": 29507121,
-  "sha256": "770c55e756f0a5f56e8a0f40d1bc9860f83f15d6bf3397ec161b4593ca71b683",
-  "apkUrl": "https://github.com/VKeyboard/OmniLens/releases/download/v1.0.21/OmniLens.apk",
+  "sizeBytes": 29490049,
+  "sha256": "a240d077a749e16ec3b609018818109ff64d1ef1a425f23ad9c752d6d22162e8",
+  "apkUrl": "https://github.com/VKeyboard/OmniLens/releases/download/v1.0.23/OmniLens.apk",
   "minVersionCode": 0,
   "mandatory": false,
   "notes": {
-    "ar": "تحديث OmniLens: بقى لوصف الفيديو طريق واحد بس، والطريق القديم اتشال من الكود خلاص فمفيش حاجة تكمّل تتكلم بعد ما تقفل. والمساعد الحي بقى يسمع طلبك الأول ويرد على طول من غير أي كلام زيادة زي «أنا معاك» أو «سامعك»، وبيرد أسرع لما تبص على حاجة تانية.",
-    "en": "OmniLens update: video description now has one path only; the old one is gone from the code, so nothing keeps talking after you close. The live assistant hears your request first and answers at once with no filler lines, and reacts faster when you turn to something else."
+    "ar": "تحديث OmniLens: رجعنا للنسخة اللي كانت ثابتة على جهازك، اللي كانت بتلتقط إطارات كتير وتوصف كل تغيير مشهد من غير ما الصوت يتقطع. النسخة دي أعلى من اللي عندك فتتثبّت فوقها عادي.",
+    "en": "OmniLens update: back to the build that was stable on your phone, the one that captured plenty of frames and described every scene change without the audio cutting. This build is higher than the one you have, so it installs over it."
   }
 }
