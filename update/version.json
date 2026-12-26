@@ -1,13 +1,13 @@
 {
-  "versionCode": 45,
+  "versionCode": 46,
   "versionName": "1.00",
-  "sizeBytes": 29507122,
-  "sha256": "a46b6d7a5f3e117220f6f2964668196251b00142f16a3069274086c52e9ccd62",
-  "apkUrl": "https://github.com/VKeyboard/OmniLens/releases/download/v1.0.20/OmniLens.apk",
+  "sizeBytes": 29507121,
+  "sha256": "770c55e756f0a5f56e8a0f40d1bc9860f83f15d6bf3397ec161b4593ca71b683",
+  "apkUrl": "https://github.com/VKeyboard/OmniLens/releases/download/v1.0.21/OmniLens.apk",
   "minVersionCode": 0,
   "mandatory": false,
   "notes": {
-    "ar": "تحديث OmniLens: وصف الفيديو بقى من غير أي ترحيب، وأول كلمة فيه وصف أول مشهد لحظة ما الفيديو يبدأ. الوقف أو الرجوع أو الإغلاق بيقفلوا الجلسة كلها فورًا، والكاميرا مش بتتفتح أصلًا أثناء الفيديو، ومفيش مايك ولا استماع خالص. ولو الفيديو خلص وهو لسه بيوصف بيكمّل جملته ووصفه للآخر وبعدين يقفل. وزوّدنا زر «اسأل» بيفتح شات تكتب فيه أو تتكلم وتسأل عن أي تفصيلة في الفيديو.",
-    "en": "OmniLens update: video description now starts straight with the first scene, with no greeting at all. Pausing, going back or closing ends the whole session at once, the camera is never opened during a video, and there is no microphone and no listening at all. A video that ends mid-description lets the sentence and the description finish naturally first. A new Ask button opens a chat where you can type or speak a question about any detail of the video."
+    "ar": "تحديث OmniLens: بقى لوصف الفيديو طريق واحد بس، والطريق القديم اتشال من الكود خلاص فمفيش حاجة تكمّل تتكلم بعد ما تقفل. والمساعد الحي بقى يسمع طلبك الأول ويرد على طول من غير أي كلام زيادة زي «أنا معاك» أو «سامعك»، وبيرد أسرع لما تبص على حاجة تانية.",
+    "en": "OmniLens update: video description now has one path only; the old one is gone from the code, so nothing keeps talking after you close. The live assistant hears your request first and answers at once with no filler lines, and reacts faster when you turn to something else."
   }
 }
